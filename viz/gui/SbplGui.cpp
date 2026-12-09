@@ -7,8 +7,6 @@
 #include <QLabel>
 #include <QCheckBox>
 #include <thread>
-#include <boost/filesystem.hpp>
-#include <boost/archive/binary_iarchive.hpp>
 
 
 SbplGui::SbplGui(): QObject(), window(nullptr)
